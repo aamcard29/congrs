@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تخرج ابنتي آمنة</title>
+    <!-- خطوط عربية وإنجليزية هادئة من جوجل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Great+Vibes&family=Tajawal:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #ecebe8;
+            font-family: 'Tajawal', sans-serif;
+            padding: 20px;
+            color: #4a4a4a;
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            max-width: 520px;
+            min-height: 750px;
+            background-color: #f9f8f6;
+            /* خلفية ورود هادئة وناعمة */
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.78), rgba(248, 246, 242, 0.85)),
+                url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            padding: 60px 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+            overflow: hidden;
+            animation: fadeIn 1.4s ease-out;
+        }
+
+        /* إطار داخلي ناعم جداً */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            right: 16px;
+            bottom: 16px;
+            border: 1px solid rgba(160, 155, 145, 0.25);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+
+        .top-text {
+            font-size: 1.15rem;
+            line-height: 2;
+            font-weight: 400;
+            color: #55524e;
+            margin-top: 10px;
+        }
+
+        .sub-heading {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #46433f;
+            margin-top: 35px;
+            letter-spacing: 0.3px;
+        }
+
+        .name-section {
+            position: relative;
+            margin: 50px 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* الاسم الإنجليزي الخفيف في الخلفية نفس فكرة الصورة */
+        .name-bg {
+            position: absolute;
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.5rem;
+            color: rgba(130, 125, 118, 0.16);
+            user-select: none;
+            z-index: 1;
+            letter-spacing: 2px;
+        }
+
+        /* الاسم العربي الكبير في المنتصف */
+        .name-ar {
+            position: relative;
+            font-family: 'Aref Ruqaa', 'Amiri', serif;
+            font-size: 5.2rem;
+            font-weight: 700;
+            color: #1f1e1d;
+            z-index: 2;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
+        }
+
+        .degree {
+            font-family: 'Amiri', serif;
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: #3d3a36;
+            margin-top: 10px;
+        }
+
+        .divider {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #b8b2a8, transparent);
+            margin: 25px auto;
+        }
+
+        .dua-text {
+            font-size: 1.15rem;
+            line-height: 2;
+            font-weight: 400;
+            color: #55524e;
+            margin-bottom: 15px;
+            padding: 0 10px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* تنسيق للشاشات الصغيرة (الجوال) */
+        @media (max-width: 480px) {
+            .card {
+                min-height: 650px;
+                padding: 45px 22px;
+            }
+            .top-text, .dua-text {
+                font-size: 1rem;
+            }
+            .sub-heading {
+                font-size: 1.1rem;
+            }
+            .name-ar {
+                font-size: 4.3rem;
+            }
+            .name-bg {
+                font-size: 4.5rem;
+            }
+            .degree {
+                font-size: 1.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="top-content">
+            <p class="top-text">
+                نشكر الله الذي كتب البداية بلطف<br>
+                ويسر الطريق بكرمه وختم المسير بجميل فضله
+            </p>
+            <p class="sub-heading">
+                تم بحمد الله تخرج ابنتي
+            </p>
+        </div>
+
+        <div class="middle-content">
+            <div class="name-section">
+                <span class="name-bg">Amna</span>
+                <h1 class="name-ar">آمنة</h1>
+            </div>
+            <p class="degree">
+                وحصولها على درجة البكالوريوس
+            </p>
+        </div>
+
+        <div class="bottom-content">
+            <div class="divider"></div>
+            <p class="dua-text">
+                اسأل الله أن يجعل طريقك نوراً وخطاك بركة<br>
+                وأن يفتح لك أبواب النجاح والسعادة والتوفيق
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
